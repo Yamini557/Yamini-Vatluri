@@ -8,7 +8,6 @@ I am a passionate **Artificial Intelligence & Data Science** student with a stro
 
 Visit my portfolio here:
 
-**https://your-portfolio-link**
 
 ---
 
