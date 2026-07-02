@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0a0a0a; }
+      .letters { fill: #f0f0f0; }
+    }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; }
+      .letters { fill: #111111; }
+    }
+    .bg { fill: #0a0a0a; }
+    .letters { fill: #f0f0f0; }
+    .dot { fill: #e3000f; }
+    .border { fill: none; stroke: #e3000f; stroke-width: 3; }
+  </style>
+  <rect class="bg" width="64" height="64" rx="12"/>
+  <rect class="border" x="2" y="2" width="60" height="60" rx="10"/>
+  <text class="letters" x="5" y="38" font-family="'Arial Black', sans-serif" font-weight="900" font-size="26" letter-spacing="-1">VR</text>
+  <circle class="dot" cx="54" cy="46" r="5"/>
+</svg>
